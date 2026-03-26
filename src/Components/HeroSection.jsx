@@ -198,7 +198,7 @@ const UltraHeroGlow = () => {
 
       <div className="absolute top-12 left-12">
         <div className="flex items-center gap-2">
-          <div className="w-2 h-2 rounded-full animate-pulse shadow-[0_0_10px_var(--primary-accent)]" style={{ backgroundColor: 'var(--primary-accent)' }} />
+          <div className="w-2 h-2 rounded-full animate-ping shadow-[0_0_10px_var(--primary-accent)]" style={{ backgroundColor: 'var(--primary-accent)' }} />
           <span className="text-[10px] font-mono tracking-widest font-bold" style={{ color: 'var(--primary-accent)' }}>AVAILABLE FOR WORK</span>
         </div>
       </div>
