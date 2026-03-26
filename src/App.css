@@ -1,0 +1,57 @@
+@layer utilities {
+  .perspective {
+    perspective: 1200px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+}
+
+
+:root {
+  --primary-accent: #3b82f6; 
+  --site-bg: #09090b;
+  --text-main: #ffffff;
+}
+
+
+* {
+  transition: background-color 0.5s ease-in-out, 
+              border-color 0.5s ease-in-out, 
+              color 0.5s ease-in-out, 
+              box-shadow 0.5s ease-in-out;
+}
+
+@keyframes shine {
+  100% { left: 125%; }
+}
+.animate-shine {
+  animation: shine 1.5s infinite;
+}
+
+body {
+  background-color: var(--site-bg);
+  color: var(--text-main);
+  
+  transition: background-color 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+ 
+  background-image: radial-gradient(circle at 50% -20%, var(--primary-accent) 0%, transparent 50%);
+  opacity: 0.15; 
+  pointer-events: none;
+  z-index: 1;
+ 
+  transition: opacity 0.6s ease;
+}
+
+
+
