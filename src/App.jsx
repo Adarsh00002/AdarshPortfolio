@@ -1,16 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { motion, useScroll, useSpring, useTransform, useMotionValue } from 'framer-motion';
-
-
-import UltraHeroGlow from './Components/HeroSection';
-import AboutNexusCluster from './Components/About';
 import SkillsSection from './Components/SkillsSection';
 import FeatureProjects from './Components/FeatureProjects';
-import ContactNexusPremium from './Components/ContactUs';
-import LiquidDock from './Components/Navbar';
 import Footer from './Components/Footer';
 import EducationSection from './Components/EducationSection';
 import { Toaster } from 'react-hot-toast';
+import About from './Components/About';
+import Navbar from './Components/Navbar';
+import HeroSection from './Components/HeroSection';
+import ContactUs from './Components/ContactUs';
 
 
 const NeonStarField = () => {
@@ -118,12 +116,12 @@ function App() {
         />
 
         <div className="fixed bottom-8 inset-x-0 z-[100] flex justify-center">
-          <LiquidDock />
+          <Navbar />
         </div>
 
         <main className="relative z-10 flex flex-col items-center">
           <section id="home" className="h-screen w-full flex items-center justify-center">
-            <UltraHeroGlow />
+            <HeroSection />
           </section>
 
           <div className="w-full max-w-7xl px-4 md:px-8 space-y-40 overflow-hidden mt-30" >
@@ -134,7 +132,7 @@ function App() {
               transition={{ duration: 0.8 }}
               id="about"
             >
-              <AuroraCard><AboutNexusCluster /></AuroraCard>
+              <AuroraCard><About /></AuroraCard>
             </motion.div>
 
             <motion.div
@@ -170,7 +168,7 @@ function App() {
               viewport={{ once: false, amount: 0.2 }}
               id="contact"
             >
-              <AuroraCard> <ContactNexusPremium /> </AuroraCard>
+              <AuroraCard> <ContactUs /> </AuroraCard>
             </motion.div>
 
             <motion.div

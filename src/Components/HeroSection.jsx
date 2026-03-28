@@ -103,7 +103,7 @@ const Satellite = ({ icon: Icon, label, x, y, z, delay, colorFrom, colorTo, glow
   </motion.div>
 );
 
-const UltraHeroGlow = () => {
+const HeroSection = () => {
   const containerRef = useRef(null);
   const x = useMotionValue(0);
   const y = useMotionValue(0);
@@ -206,4 +206,4 @@ const UltraHeroGlow = () => {
   );
 };
 
-export default UltraHeroGlow;
+export default HeroSection;

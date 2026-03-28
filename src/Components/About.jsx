@@ -38,7 +38,7 @@ const KineticShard = ({ children, x, y, z, rotate, delay = 0, speed = 1, classNa
   );
 };
 
-const AboutNexusCluster = () => {
+const About = () => {
   const containerRef = useRef(null);
   const mouseX = useMotionValue(0);
   const mouseY = useMotionValue(0);
@@ -342,4 +342,4 @@ const AboutNexusCluster = () => {
   );
 };
 
-export default AboutNexusCluster;
+export default About;

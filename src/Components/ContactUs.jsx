@@ -63,7 +63,7 @@ const InputField = ({ icon: Icon, label, type = "text", placeholder, isTextarea,
 
 
 
-const ContactNexusPremium = () => {
+const ContactUs = () => {
 
   const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({
@@ -300,4 +300,4 @@ const ContactNexusPremium = () => {
   );
 };
 
-export default ContactNexusPremium;
+export default ContactUs;

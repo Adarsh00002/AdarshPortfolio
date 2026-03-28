@@ -27,7 +27,7 @@ const NavIcon = ({ icon: Icon, active, onClick, color }) => {
   );
 };
 
-const LiquidDock = () => {
+const Navbar = () => {
   const [active, setActive] = useState('home');
 
 
@@ -120,4 +120,4 @@ const LiquidDock = () => {
   );
 };
 
-export default LiquidDock;
+export default Navbar;
